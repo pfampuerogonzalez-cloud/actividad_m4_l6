@@ -1,0 +1,4 @@
+Hola.
+Mi nombre es Pablo.
+Este es el modulo de Python.
+Cuarta línea agregada en modo append.
